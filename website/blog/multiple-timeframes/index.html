@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One chart move, two timeframes | Smart Money Institute</title>
+  <meta name="description" content="Build a single hourly candle from four smaller candles and see which details disappear.">
+  <link rel="canonical" href="https://websitecoach-alpha.vercel.app/blog/multiple-timeframes/">
+  <link rel="icon" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/blog.css">
+</head>
+<body>
+  <header class="container">
+    <nav class="nav glass" aria-label="Main">
+      <a href="../../" class="brand"><img src="../../assets/favicon.svg" alt="" width="34" height="34"><span class="brand-name">Smart Money <span>Institute</span></span></a>
+      <a href="../../#programs" class="btn btn-primary btn-sm">Mentorship ↗</a>
+    </nav>
+  </header>
+  <main class="container journal">
+
+  <article>
+    <a href="../#multiple-timeframes" class="back">← All guides</a> · Lesson 12 of 13
+    <h1>One chart move, two timeframes</h1>
+    <p class="intro">Build a single hourly candle from four smaller candles and see which details disappear.</p>
+    <svg class="chart" aria-hidden="true" viewBox="0 0 380 180" fill="#eee" text-anchor="middle"><path d="M42 67V144" stroke="#9debd0" stroke-width="2.3" fill="none" /><rect x="33" y="84" width="18" height="45" fill="#9debd0"/><path d="M88 80V119" stroke="#bbbcc8" stroke-width="2.3" fill="none" /><rect x="79" y="84" width="18" height="30" fill="#bbbcc8"/><path d="M134 47V123" stroke="#9debd0" stroke-width="2.3" fill="none" /><rect x="125" y="54" width="18" height="60" fill="#9debd0"/><path d="M180 39V80" stroke="#bbbcc8" stroke-width="2.3" fill="none" /><rect x="171" y="54" width="18" height="15" fill="#bbbcc8"/><path d="M220 90H252M242 81L252 90L242 99" stroke="#eee" stroke-width="2.3" fill="none" /><path d="M310 39V144" stroke="#9debd0" stroke-width="2.3" fill="none" /><rect x="289" y="69" width="42" height="60" fill="#9debd0"/><text x="110" y="27" fill="#9debd0">4 × 15 min</text><text x="309" y="27" fill="#9debd0">1 hour</text><text x="111" y="164" fill="#9debd0">103  101  105  104</text><text x="309" y="164" fill="#9debd0">104</text></svg>
+    <h2>Set the clock</h2>
+    <p>Choose four consecutive fifteen-minute candles that start on the hour and share the same price feed. For a simple example, imagine the first opens at 100. The four candles then close at 103, 101, 105 and 104 in that order.</p>
+    <h2>Build the hourly candle</h2>
+    <p>Suppose the lowest price across all four candles was 99 and the highest was 106. The hourly candle opens at 100, reaches 106, dips as low as 99 and closes at 104. Its body summarises a four-point gain. You cannot recover the sequence of smaller closes just by looking at that body.</p>
+    <h2>Explain an apparent contradiction</h2>
+    <p>A trader watching the second fifteen-minute candle sees a fall from 103 to 101. Someone reviewing the completed hour sees an upward move. Both descriptions can be accurate. Write the interval beside a statement such as price moved down so another reader can reproduce it.</p>
+    <h2>Try a blind reconstruction</h2>
+    <p>Before opening the hourly view, write down the first open, highest high, lowest low and final close from four aligned candles. Switch timeframes and compare. If the values differ, check the timestamps and whether the final candle had finished forming.</p>
+    <p class="source">Further reading on <a href="https://innercircletrader.net/tutorials/ict-top-down-analysis/">Inner Circle Trader ↗</a></p>
+    <a class="next" href="../smc-practice-journal/">Next · Build an SMC practice journal →</a>
+  </article>
+    <aside class="study">
+      <h2>Learn with a mentor</h2>
+      <p>Join a 30-day online batch for ₹5,999. Live classes run on alternate days and include recordings.</p>
+      <div class="hero-ctas"><a class="btn btn-primary" href="https://wa.me/918368125752?text=Hi%2C%20I%27d%20like%20to%20apply%20for%20the%2030-day%20Online%20Mentorship%20(%E2%82%B95%2C999).%20When%20does%20the%20next%20batch%20start%3F">Apply on WhatsApp ↗</a><a class="btn btn-glass" href="../../#demo">Watch demo</a></div>
+    </aside>
+  </main>
+  <footer class="container"><a href="../../">← Smart Money Institute</a><p>Illustrative examples for education only. Trading involves risk of loss.</p></footer>
+</body>
+</html>
