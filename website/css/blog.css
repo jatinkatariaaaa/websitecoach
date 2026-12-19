@@ -1,0 +1,39 @@
+body { background:radial-gradient(ellipse at 65% 0, #1b1d20, #090909 54%) no-repeat; }
+header.container { padding-top:12px; }
+.journal { padding-top:clamp(44px,7vw,98px); }
+.journal h1 { font-size:clamp(2.6rem,5.9vw,5.5rem); letter-spacing:-.055em; font-weight:520; line-height:1.02; margin:24px 0; }
+.journal h2 { font-size:clamp(1.55rem,2.1vw,2rem); line-height:1.15; font-weight:520; letter-spacing:-.035em; }
+.journal p { color:#c1c2c6; line-height:1.72; margin-top:14px; }
+.journal .intro { max-width:630px; font-size:clamp(1.05rem,1.5vw,1.28rem); margin-bottom:44px; }
+.guides { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.guide { display:flex; flex-direction:column; padding:10px; transition:transform .25s, border-color .25s; }
+.guide:hover { transform:translateY(-4px); border-color:#aaa; }
+.chart { background:linear-gradient(90deg,#ffffff08 1px,transparent 1px),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(150deg,#24272c,#101114); background-size:30px 30px,30px 30px,auto; border-radius:20px; width:100%; font:14px var(--mono); }
+.guide div { padding:24px 15px; }
+.guide small, .back { font:13px var(--mono); color:#9debd0; letter-spacing:.06em; }
+.guide h2 { margin-top:14px; }
+.guide strong { font-weight:550; margin:auto 15px 18px; }
+article,.study { max-width:730px; margin:auto; }
+article .chart { max-width:570px; margin:0 auto 48px; }
+article h2 { margin-top:36px; }
+article p { font-size:clamp(1rem,1.5vw,1.15rem); }
+article h1 { font-size:clamp(2.5rem,5vw,4.4rem) !important; }
+article .source { margin:36px 0; font-size:.9rem; }
+.source a, .next:hover, footer a:hover { text-decoration:underline; text-underline-offset:4px; }
+.next { color:#9debd0; display:block; border-top:1px solid var(--line); padding-top:24px; }
+.study { margin-top:72px; padding:36px; background:#171819; border:1px solid var(--line); border-radius:28px; }
+.guides + .study { max-width:none; }
+.study .hero-ctas { margin-top:24px; }
+footer.container { border-top:1px solid var(--line); margin-top:72px; padding-block:32px; display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between; font-size:14px; }
+footer p { color:var(--text-2); }
+@media (max-width: 850px) {
+  .guides { grid-template-columns:1fr; }
+  .guide .chart { max-width:490px; align-self:center; }
+  .study { padding:24px; }
+}
+@media (max-width: 420px) {
+  .nav { gap:4px; padding-left:10px; }
+  .nav .brand { gap:5px; }
+  .nav .btn { font-size:13px; padding-inline:11px; }
+  .brand-name { font-size:14px; }
+}
